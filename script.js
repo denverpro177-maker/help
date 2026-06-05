@@ -5,7 +5,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Create HTML5 Audio API object
     const audio = new Audio('audio.mp3');
-    audio.volume = 1.0; // Set volume to 100%
+    audio.volume = 10.0; // Set volume to 100%
 
     checkButton.addEventListener('click', () => {
         // Reset states
